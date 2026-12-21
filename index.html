@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JINXAI NEXUS â€” Zero-Python Rust &amp; WASM AI Host + Native MCP 2.0 Gateway</title>
+  <meta name="description" content="JINXAI NEXUS (mcp.dubwarz.live) is a single-binary Rust + 200 KB WASM AI host and native MCP 2.0 gateway. Zero Python dependency hell, 2.5-bit ternary compression, and 95.7% edge offload cost savings.">
+  <link rel="canonical" href="https://mcp.dubwarz.live/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JINXAI NEXUS â€” Zero-Python Rust &amp; WASM AI Host + MCP 2.0 Gateway">
+  <meta property="og:description" content="One Rust binary + 200 KB WASM WebOS + native MCP 2.0 JSON-RPC gateway. Built to eliminate Python/CUDA dependency hell and cloud GPU bloat.">
+  <meta property="og:url" content="https://mcp.dubwarz.live/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JINXAI NEXUS â€” Rust + WASM AI Host &amp; Native MCP 2.0 Gateway">
+  <meta name="twitter:description" content="16 local Rust MCP tools, remote federation at mcp.dubwarz.live/MCP, 2.5-bit ternary compression, and 95.7% edge offload savings.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "JINXAI NEXUS",
+    "alternateName": "JINXAI MCP Gateway",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, WebAssembly, Cross-Platform Browser",
+    "url": "https://mcp.dubwarz.live/",
+    "softwareVersion": "0.3.0",
+    "description": "Single-binary Rust and WebAssembly AI host, WebOS shell, and native Model Context Protocol (MCP 2025-06-18) gateway featuring 16 local Rust tools, 2.5-bit ternary compression, edge offload planning, and Nova Ledger calibration.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0e1627;
+      --border: #1e2d4d;
+      --text: #e6eefc;
+      --muted: #93a7cb;
+      --accent: #38bdf8;
+      --accent2: #a78bfa;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #111d38 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 72px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+      flex-wrap: wrap; gap: 12px;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.08em; color: var(--text); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 56px 0 36px; }
+    .eyebrow {
+      display: inline-block; font-size: 0.8rem; font-weight: 700;
+      letter-spacing: 0.12em; color: var(--accent);
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.12; margin: 0 0 18px; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 760px; margin: 0 0 28px; }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 10px;
+      font-weight: 700; text-decoration: none; border: 1px solid var(--border);
+      color: var(--text); background: var(--panel);
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #040812; border: none;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px; margin: 36px 0;
+    }
+    .card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .metric { font-size: 1.75rem; font-weight: 800; color: var(--ok); margin-bottom: 4px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    pre {
+      background: #040812; border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px; overflow-x: auto;
+      font-size: 0.9rem; color: #dbeafe;
+    }
+    h2 { margin-top: 44px; font-size: 1.6rem; }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.9rem;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./">JINXAI <span>NEXUS</span></a>
+      <div class="nav-links">
+        <a href="./vs-comfyui.html">JINXAI vs. ComfyUI</a>
+        <a href="#connect">Connect MCP</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./server.json">server.json</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow">MCP 2025-06-18 // RUST + WASM AI HOST</div>
+      <h1>One Rust binary. 200 KB WASM.<br>Zero Python dependency hell.</h1>
+      <p class="lead">
+        JINXAI NEXUS is a deterministic Rust + WebAssembly AI host, WebOS workspace, and native
+        Model Context Protocol (MCP 2.0) gateway. Run 16 local Rust MCP tools, compress weights
+        with 2.5-bit ternary block coding, and offload inference to Browser WebGPU, Phone NPU,
+        and CPU AVX2 at 95.7% lower cost than cloud-only GPUs.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="./vs-comfyui.html">Compare JINXAI vs. ComfyUI</a>
+        <a class="btn" href="#connect">Connect Your MCP Client</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Verified architecture metrics">
+      <div class="card">
+        <div class="metric">16 Tools</div>
+        <h3>Native MCP 2.0 Core</h3>
+        <p>JSON-RPC 2.0 (<code>2025-06-18</code>) built directly into the Rust host plus remote federation at <code>https://mcp.dubwarz.live/MCP</code>.</p>
+      </div>
+      <div class="card">
+        <div class="metric">12.8x</div>
+        <h3>2.5-Bit Ternary Codec</h3>
+        <p>Verified <code>btc158_compress</code> achieves 12.8x compression vs FP32 (6.4x vs FP16, 1.8x vs Q4_0) in 22.08 ms measured quantize time.</p>
+      </div>
+      <div class="card">
+        <div class="metric">95.7%</div>
+        <h3>Edge Offload Savings</h3>
+        <p><code>edge_offload_plan</code> splits a 3B 2-bit model (0.698 GB) across WebGPU, Phone NPU, and CPU AVX2: $1.56/mo vs $36/mo cloud-only.</p>
+      </div>
+      <div class="card">
+        <div class="metric">~200 KB</div>
+        <h3>Shared Rust + WASM Engine</h3>
+        <p><code>nexus-core</code> compiles to both the native host and a plain C-ABI <code>wasm32-unknown-unknown</code> module with zero bindgen bloat.</p>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2>Connect Any MCP Client in 10 Seconds</h2>
+      <p style="color:var(--muted)">
+        Compatible with Claude Desktop, Cursor, Windsurf, Cline, and any streamable HTTP MCP client supporting protocol <code>2025-06-18</code>.
+      </p>
+      <pre>{
+  "mcpServers": {
+    "jinxai-nexus": {
+      "type": "streamable-http",
+      "url": "https://mcp.dubwarz.live/MCP"
+    }
+  }
+}</pre>
+    </section>
+
+    <section>
+      <h2>Built-In Subsystems</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Beacon MCP Bridge</h3>
+          <p>Local <code>POST /mcp</code> endpoint and remote federation client with strict header-only auth and structured JSON responses.</p>
+        </div>
+        <div class="card">
+          <h3>Sentinel Agent Core</h3>
+          <p>Executes live neural hypersolution chains (<code>gguf_inspect</code> &rarr; <code>btc158_compress</code> &rarr; <code>edge_offload_plan</code>).</p>
+        </div>
+        <div class="card">
+          <h3>Quasar Codec &amp; Scope Atlas</h3>
+          <p>Deterministic 2-bit ternary block codec plus a 22-scope, 136-classification taxonomy engine running identically in Rust and WASM.</p>
+        </div>
+        <div class="card">
+          <h3>Nova Ledger</h3>
+          <p>Append-only JSONL prediction ledger with Brier score calibration so every operational claim is falsifiable and measured.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>JINXAI NEXUS v0.3.0 &middot; Rust + WASM + MCP 2.0</div>
+      <div>
+        <a href="./vs-comfyui.html">vs. ComfyUI</a> &middot;
+        <a href="./llms.txt">llms.txt</a> &middot;
+        <a href="./server.json">MCP Registry Manifest</a> &middot;
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
+

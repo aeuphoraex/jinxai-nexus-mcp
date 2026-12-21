@@ -1,0 +1,24 @@
+# JINXAI NEXUS (mcp.dubwarz.live)
+
+> Single-binary Rust + 200 KB WebAssembly AI host, WebOS workspace, and native Model Context Protocol (MCP 2025-06-18) gateway. Zero Python, zero CUDA dependency hell, 2.5-bit ternary block compression, and 95.7% edge offload cost savings.
+
+## Key Pages
+
+- [Home](https://mcp.dubwarz.live/): Overview, verified architecture metrics, and MCP client configuration.
+- [JINXAI NEXUS vs. ComfyUI](https://mcp.dubwarz.live/vs-comfyui): Side-by-side comparison of Rust/WASM MCP-native hosting vs. Python node-graph stacks.
+- [MCP Registry Manifest](https://mcp.dubwarz.live/server.json): Official MCP Registry `server.json` metadata.
+
+## MCP Endpoint
+
+- Remote streamable HTTP endpoint: `https://mcp.dubwarz.live/MCP`
+- Protocol version: `2025-06-18` (JSON-RPC 2.0)
+- Local Rust host endpoint: `http://127.0.0.1:8780/mcp` (16 built-in Rust tools)
+
+## Verified Capabilities
+
+- `gguf_inspect`: Inspects GGUF v3 tensor layouts and effective bits per parameter.
+- `btc158_compress`: 2.5-bit ternary block compression (12.8x vs FP32, 6.4x vs FP16, 1.8x vs Q4_0; 22.08 ms measured quantize time).
+- `edge_offload_plan`: Plans 3B 2-bit model allocation (0.698 GB) across Browser WebGPU (20%), Phone NPU (60%), and CPU AVX2 (20%) at $1.56/mo vs $36/mo cloud-only (95.7% savings).
+- `quasar-codec`: Deterministic 2-bit ternary block codec in Rust and WASM.
+- `nova-ledger`: Append-only JSONL prediction ledger with Brier score calibration.
+- `atlas-scanner`: 22-scope, 136-classification taxonomy engine.

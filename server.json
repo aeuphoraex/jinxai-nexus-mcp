@@ -1,0 +1,18 @@
+﻿{
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.aeuphoraex/jinxai-nexus-mcp",
+    "title":  "JINXAI NEXUS MCP Gateway",
+    "description":  "Zero-Python Rust + WASM AI host and native MCP 2.0 gateway featuring 2.5-bit ternary compression (12.8x vs FP32), edge offload planning (95.7% savings vs cloud GPU), and 16 local Rust tools.",
+    "version":  "0.3.0",
+    "websiteUrl":  "https://mcp.dubwarz.live/",
+    "remotes":  [
+                    {
+                        "type":  "streamable-http",
+                        "url":  "https://mcp.dubwarz.live/MCP"
+                    }
+                ],
+    "repository":  {
+                       "url":  "https://github.com/aeuphoraex/jinxai-nexus-mcp",
+                       "source":  "github"
+                   }
+}

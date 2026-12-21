@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JINXAI NEXUS vs. ComfyUI â€” Zero-Python Rust &amp; WASM MCP AI Host Comparison</title>
+  <meta name="description" content="Compare JINXAI NEXUS (mcp.dubwarz.live) vs. ComfyUI: eliminate Python/CUDA dependency hell, custom-node workflow rot, and cloud GPU tax with a single-binary Rust + WASM MCP 2.0 AI host.">
+  <link rel="canonical" href="https://mcp.dubwarz.live/vs-comfyui">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="JINXAI NEXUS vs. ComfyUI â€” Zero-Python Rust &amp; WASM MCP AI Host">
+  <meta property="og:description" content="Why developers tired of Python virtualenvs, broken custom nodes, and cloud GPU bills pair or replace ComfyUI with JINXAI NEXUS.">
+  <meta property="og:url" content="https://mcp.dubwarz.live/vs-comfyui">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is JINXAI NEXUS different from ComfyUI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ComfyUI is a Python and PyTorch node-graph interface built primarily for image and video diffusion models. JINXAI NEXUS is a single-binary Rust and 200 KB WebAssembly AI host and WebOS with native MCP 2.0 (2025-06-18) tool execution, 2.5-bit ternary compression, and edge-offload planning with zero Python or CUDA dependency management."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does JINXAI NEXUS require Python, pip, or local CUDA drivers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. JINXAI NEXUS compiles to a single native Rust binary and a ~200 KB wasm32-unknown-unknown browser module, eliminating Python virtualenvs, pip conflicts, and broken custom-node updates."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does JINXAI NEXUS connect to AI coding agents like Claude and Cursor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "JINXAI NEXUS speaks MCP JSON-RPC 2.0 natively with 16 built-in Rust tools on its local endpoint and remote streamable HTTP federation at https://mcp.dubwarz.live/MCP."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070b14; --panel: #0e1627; --border: #1e2d4d;
+      --text: #e6eefc; --muted: #93a7cb; --accent: #38bdf8; --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 72px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 28px 0 14px; }
+    h2 { margin-top: 40px; font-size: 1.45rem; }
+    p, li { color: var(--muted); }
+    table {
+      width: 100%; border-collapse: collapse; margin: 24px 0;
+      background: var(--panel); border: 1px solid var(--border);
+    }
+    th, td {
+      padding: 14px; text-align: left; border-bottom: 1px solid var(--border);
+      vertical-align: top; font-size: 0.94rem;
+    }
+    th { color: var(--text); background: rgba(56, 189, 248, 0.08); }
+    .win { color: var(--ok); font-weight: 600; }
+    .box {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px; margin: 24px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./" style="font-weight:800;color:#e6eefc">JINXAI <span style="color:#38bdf8">NEXUS</span></a>
+      <a href="./">&larr; Back to Home</a>
+    </nav>
+
+    <h1>JINXAI NEXUS vs. ComfyUI: Why Builders Are Moving to a Zero-Python, MCP-Native AI Host</h1>
+    <p>
+      ComfyUI pioneered open-source node-based diffusion workflows, but its Python/PyTorch stack
+      brings four recurring bottlenecks: dependency hell, custom-node workflow rot, tangled
+      node-spaghetti UIs, and steep cloud GPU costs. <strong>JINXAI NEXUS</strong>
+      (<code>https://mcp.dubwarz.live</code>) takes a clean-slate architecture: a single Rust
+      binary, a ~200 KB WebAssembly engine, a unified WebOS workspace, and native MCP 2.0
+      protocol support from day one.
+    </p>
+
+    <h2>Side-by-Side Architecture Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>ComfyUI</th>
+          <th>JINXAI NEXUS (<code>mcp.dubwarz.live</code>)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Runtime &amp; Install</strong></td>
+          <td>Python + PyTorch + CUDA + git-cloned custom node repos</td>
+          <td class="win">Single compiled Rust binary + ~200 KB WASM (zero Python, zero pip)</td>
+        </tr>
+        <tr>
+          <td><strong>MCP / Agent Integration</strong></td>
+          <td>External <code>comfy-mcp</code> stdio wrapper or paid Comfy Cloud MCP</td>
+          <td class="win">Native MCP 2.0 (<code>2025-06-18</code>) core with 16 local Rust tools + remote HTTP federation</td>
+        </tr>
+        <tr>
+          <td><strong>Model Compression &amp; Cost</strong></td>
+          <td>Full-weight GPU checkpoints; high local VRAM or cloud GPU rental</td>
+          <td class="win">2.5-bit ternary codec (12.8x vs FP32) + edge offload plan ($1.56/mo vs $36/mo = 95.7% savings)</td>
+        </tr>
+        <tr>
+          <td><strong>Interface Model</strong></td>
+          <td>Blank node-and-wire canvas prone to spaghetti graphs</td>
+          <td class="win">Unified WebOS desktop shell with 10 focused, deterministic apps</td>
+        </tr>
+        <tr>
+          <td><strong>Reproducibility</strong></td>
+          <td>Shared JSON workflows break when custom nodes drift</td>
+          <td class="win">Shared <code>nexus-core</code> crate produces identical math on server and browser WASM</td>
+        </tr>
+        <tr>
+          <td><strong>Verification &amp; Audit</strong></td>
+          <td>No native prediction or calibration ledger</td>
+          <td class="win">Built-in Nova Ledger (append-only JSONL + Brier score calibration)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>When to Choose Which</h2>
+    <div class="box">
+      <ul>
+        <li><strong>Use ComfyUI</strong> when you specifically need community Stable Diffusion / FLUX / video custom nodes on a dedicated CUDA GPU.</li>
+        <li><strong>Use JINXAI NEXUS</strong> when you want a zero-Python, MCP-native AI host, deterministic Rust + WASM execution, 2.5-bit ternary compression, and 95.7% lower-cost edge offload planning controllable directly by Claude, Cursor, or autonomous agents.</li>
+      </ul>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>Does JINXAI NEXUS require Python or CUDA drivers?</h3>
+    <p>No. Both the host and the browser compute engine compile from one Rust workspace (<code>nexus-core</code>, <code>nexus-host</code>, <code>nexus-wasm</code>).</p>
+
+    <h3>How do I connect Claude Desktop or Cursor to JINXAI NEXUS?</h3>
+    <p>Point your MCP client to <code>https://mcp.dubwarz.live/MCP</code> using streamable HTTP transport (protocol <code>2025-06-18</code>) or run the local Rust host on <code>127.0.0.1:8780/mcp</code>.</p>
+
+    <p style="margin-top:36px"><a href="./">Return to JINXAI NEXUS Home &rarr;</a></p>
+  </div>
+</body>
+</html>
+
