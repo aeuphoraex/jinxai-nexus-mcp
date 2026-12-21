@@ -1,4 +1,6 @@
-﻿# JINXAI NEXUS (`mcp.dubwarz.live`)
+# JINXAI NEXUS (`mcp.dubwarz.live`)
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3/badge.svg)](https://www.tensorblock.co/mcp/servers/aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3)
 
 **Zero-Python Rust + 200 KB WebAssembly AI Host, WebOS Workspace, and Native MCP 2.0 (`2025-06-18`) Gateway.**
 
