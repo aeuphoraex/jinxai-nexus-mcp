@@ -1,4 +1,4 @@
-﻿{
+{
     "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name":  "io.github.aeuphoraex/jinxai-nexus-mcp",
     "title":  "JINXAI NEXUS MCP Gateway",
