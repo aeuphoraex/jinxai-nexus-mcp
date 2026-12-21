@@ -2,7 +2,7 @@
     "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name":  "io.github.aeuphoraex/jinxai-nexus-mcp",
     "title":  "JINXAI NEXUS MCP Gateway",
-    "description":  "Zero-Python Rust + WASM AI host \u0026 MCP 2.0 gateway: GGUF inspection, 2.5-bit ternary compression, edge offload.",
+    "description":  "Rust + WASM MCP 2.0 AI host: GGUF v3 inspect, 2.5-bit ternary codec, and edge offload planner.",
     "version":  "0.3.0",
     "websiteUrl":  "https://aeuphoraex.github.io/jinxai-nexus-mcp/",
     "remotes":  [
